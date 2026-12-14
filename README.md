@@ -14,6 +14,7 @@
 | [0053-maximum-subarray](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -295,6 +296,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0268-missing-number) |
@@ -306,4 +308,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0796-rotate-string) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
