@@ -12,6 +12,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0074-search-a-2d-matrix) |
@@ -315,6 +316,7 @@
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0039-combination-sum) |
+| [0046-permutations](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Mayank771-Dev/DSA-Mastery/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
